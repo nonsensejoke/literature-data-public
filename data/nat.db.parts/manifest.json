@@ -1,14 +1,14 @@
 {
   "format_version": 1,
   "database": "nat.db",
-  "size_bytes": 1339392,
-  "sha256": "d63526f2e80bc66d69d8f24be6a221b41e646e32538ecba392edcfe8a1a98c5c",
+  "size_bytes": 1347584,
+  "sha256": "6852e5f981ead73ced810a4f95e2ca47a301d653ef2b9d602e2c91c11e69fdf8",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
-      "size_bytes": 1339392,
-      "sha256": "d63526f2e80bc66d69d8f24be6a221b41e646e32538ecba392edcfe8a1a98c5c"
+      "size_bytes": 1347584,
+      "sha256": "6852e5f981ead73ced810a4f95e2ca47a301d653ef2b9d602e2c91c11e69fdf8"
     }
   ]
 }
