@@ -12,7 +12,7 @@ import sys
 import tempfile
 from contextlib import closing
 
-DATABASES = ("articles.db", "nat.db", "preprint.db")
+DATABASES = ("articles.db", "nat.db", "preprint.db", "rsc.db")
 CHUNK_SIZE = 48 * 1024 * 1024
 SIDECARS = ("-wal", "-shm", "-journal")
 BLOCK_SIZE = 1024 * 1024
@@ -220,7 +220,7 @@ def main(argv: list[str] | None = None) -> int:
     for command in ("pack", "restore", "verify"):
         subparser = subparsers.add_parser(command)
         subparser.add_argument("--data-dir", type=Path, default=Path("data"))
-        subparser.add_argument("--database", choices=DATABASES, action="append", help="Repeat to select databases; default: all three")
+        subparser.add_argument("--database", choices=DATABASES, action="append", help="Repeat to select databases; default: all four")
         if command == "restore":
             subparser.add_argument("--force", action="store_true", help="Replace differing files; close all SQLite connections first")
             subparser.add_argument("--output-dir", type=Path, help="Restore into a separate directory, e.g. a release staging directory")

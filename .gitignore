@@ -7,3 +7,15 @@
 *.db-journal
 .db-volumes-*/
 __pycache__/
+
+# SQLite working files (restored from data/*.db.parts).
+/data/articles.db
+/data/nat.db
+/data/preprint.db
+/data/rsc.db
+*.db-wal
+*.db-shm
+*.db-journal
+.db-volumes-*/
+.doi-ownership-*.lock
+__pycache__/
