@@ -1,6 +1,6 @@
-Last updated: 2026-12-09 08:53:48 UTC
+Last updated: 2026-12-09 08:58:13 UTC
 Supplemental Nature ingest: 0
 articles.db: 106225664 bytes (101.30 MiB), 3 part(s)
 nat.db: 1351680 bytes (1.29 MiB), 1 part(s)
 preprint.db: 268140544 bytes (255.72 MiB), 6 part(s)
-rsc.db: 208896 bytes (0.20 MiB), 1 part(s)
+rsc.db: 221184 bytes (0.21 MiB), 1 part(s)
