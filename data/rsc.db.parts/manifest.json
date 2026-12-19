@@ -1,14 +1,14 @@
 {
   "format_version": 1,
   "database": "rsc.db",
-  "size_bytes": 540672,
-  "sha256": "4cb7e49cfe82e036089d56846e0ac8dfd08beb679308e54ef424d0b8230f3fdc",
+  "size_bytes": 548864,
+  "sha256": "bd9946d653a7d064d6e2e0484a1b602ec1461ff6f4d4d42e2ba10ca384a17795",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
-      "size_bytes": 540672,
-      "sha256": "4cb7e49cfe82e036089d56846e0ac8dfd08beb679308e54ef424d0b8230f3fdc"
+      "size_bytes": 548864,
+      "sha256": "bd9946d653a7d064d6e2e0484a1b602ec1461ff6f4d4d42e2ba10ca384a17795"
     }
   ]
 }
