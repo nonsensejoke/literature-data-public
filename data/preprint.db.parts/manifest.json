@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "preprint.db",
-  "size_bytes": 311275520,
-  "sha256": "1b2fdb4725121c8be34fb955a3172251bb56e9daf4eaefb0e65a848e8efd1cf9",
+  "size_bytes": 311291904,
+  "sha256": "ec74be71112019ae86b6df28006d3256ec5253e65f62b0e35bb819357f091e38",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "e8eea869a62f670eac476d24447d344ece6869d523e4c4569c23c6f35c779e78"
+      "sha256": "ff187e5f8284f09350f9462dec2b8ef7fafb8ec85898190d04fede9d22191d9f"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "d76f1be48866ba569f0af585b1259b869111fe4bfd9f4ff12492f07ec94b52d9"
+      "sha256": "e263fc9eb55d422f032d42caf7c8810eda67454d8ccc546218f150a38b8efeb5"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "bc8c5eb6732c0fa3802331596e2f0c84811ece9b8bafb7c0fd32c2b4b470da6c"
+      "sha256": "9b69b1d27f190283b9ba063e0af117a6d7fc28aaac5e3a7e98ff9275463ab618"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "c4d4b923ce3cdf1fc73582482da32363a10c29970e5cf68e55dbfc15493091fd"
+      "sha256": "3e549d815c581b67f5c672d5e121410d22391f56f3d033da7d02fa5d7bdfe2f8"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "01b83ca110c401ec4ab88e743a7c37c1bbe41d43f7e29b54e2b491aab900fb62"
+      "sha256": "184676e036f559921a8816588edff72c9c75ff728a863c149905684bc3b52ea1"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "b86177934e01b082cc63319187010e8b0edc9c3759e218ab7cc4fed3ab2a691b"
+      "sha256": "f77b60761d0eeb90ccb2aa36d8609e5a91f3412088243ba4d27fd3d6e27ade90"
     },
     {
       "name": "part-00006",
-      "size_bytes": 9285632,
-      "sha256": "f04a5f7749c5d359116fea5f301721b449c56c34e40889c23232e9f1080039aa"
+      "size_bytes": 9302016,
+      "sha256": "35b11e770db4e331607fc49ab27953194f194c0661d8b41f9cff622e67db0267"
     }
   ]
 }
