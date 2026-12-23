@@ -2,13 +2,13 @@
   "format_version": 1,
   "database": "nat.db",
   "size_bytes": 1409024,
-  "sha256": "79c5aec9d47d6e0b63f336d2ab919045e2128caf006af45dbc70b14c2f0370d7",
+  "sha256": "52fe5428c1b998bf9b485230bb5a3f2273429114a8950d83db13131023f29284",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 1409024,
-      "sha256": "79c5aec9d47d6e0b63f336d2ab919045e2128caf006af45dbc70b14c2f0370d7"
+      "sha256": "52fe5428c1b998bf9b485230bb5a3f2273429114a8950d83db13131023f29284"
     }
   ]
 }
