@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "preprint.db",
-  "size_bytes": 321593344,
-  "sha256": "ad70a85bf3e564234391418a9d8dbf1a78fa23deab3898e3d068119d518446c8",
+  "size_bytes": 321880064,
+  "sha256": "de991eaa0f833d29bce83afcc7e8ef1c31486007618b7e16c0627a7c3792b072",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "202222c7d94e7d9505ff953476028bdf314aca34c6f22fecd9994dc908d4360f"
+      "sha256": "65e0614bd725de6760b7af810a3c6fa0fb8a36ffda21dc2f3b600ad5072dfcb7"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "e336f9f9c4c54517213315db4b72e7656721e2e3856b979b72c346863b98008d"
+      "sha256": "9ecc3e14fbebcb5861f30eb4012475b4b7f0ae526285723d7191346acb77c205"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "edc27d46438c8c3d3e721eb2b8aa188c6001e600a30aa26d09e589e2e3844804"
+      "sha256": "0454f7d1a48ee4468d211e63c8771dc390621e5bbd77d4b497d47a9d79239cf1"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "565480721e9faaf206caffc3c19d597793df021e8de213518269e193f679a2df"
+      "sha256": "31b9f5442def86a5abccabd1353fca105e29b5f5f5aa8586a7c01dd8fb0bb454"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "8394049f04ed6bb265cf6e97a4d77455607f8691085408237df1beb71c988d98"
+      "sha256": "a6a7d5154593e1215ac733ea86bdce749cad6dd96248a4c78cfb49ce6383cec9"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "93d070e22aa5e015fb2c6133ac716b64d2caa4c74dde77cfb7f18d3e8eb28340"
+      "sha256": "ca1aef3dafcd449fd13e3c66c4ef8cbd2968b1732a85fdf012b6e66456567ef1"
     },
     {
       "name": "part-00006",
-      "size_bytes": 19603456,
-      "sha256": "f5b67dcf9ac4d0e9bd4dcda8756cbc9b3ddb2000be9ca5671c8599471ebf6d41"
+      "size_bytes": 19890176,
+      "sha256": "2e485f537d1531a7b11789f985e599959ef048253e1e3e2bde2e0a415bbbf4e6"
     }
   ]
 }
