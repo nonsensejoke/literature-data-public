@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "preprint.db",
-  "size_bytes": 329961472,
-  "sha256": "97619a275e1e12894de0e42113a12584a546a89e4cc79775a59e50336ebd050c",
+  "size_bytes": 332771328,
+  "sha256": "3fd8970a249356851fc103f9ef0380ba7883e36e71e32ac654a98eaad8f894eb",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "a6dff2c126aa5fd6e8cc9365f72ec3b570967449264701909b06dd789605f23c"
+      "sha256": "f4ccbc72aea3c973d17f8e3e820249bf0a745b7d9910a21f1bf91a95ca1d88d3"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "9f0ffdf6b7cad17e1f3bfeaa1e9053c9f18573e557cd85d4ded66dc91fc9dc53"
+      "sha256": "be96d60ddea14e397eef778e396c65fb627c224a69b4b9f097b9b91f6764d654"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "2f83e63b76e7f659eae279fe43ed4ffb878e5c2a83893d8c268de9a5dd18abf9"
+      "sha256": "08868a838b73c8bb0e21315e7daab303fa160ded9703cc050adbf01f19de70ac"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "c2746b1d31b144c59691b0b58a2547e4593c73494b5b33110e387561c30211ea"
+      "sha256": "804800fd812f9d1cdf9de2ef7b72951ebedd64199ddfb293779e1c253ee057ed"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "b792346c2ac94e30ba2691b9da3d3acbc6302c7dcee9372ea954d286bee41cde"
+      "sha256": "3a50a7df49557dd131ec30642607ba59544b48cc35048ba81d1a397cf3c24a44"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "3400ef20e9fb8bd1e02a1c770d90e7a7fa3960084def8f96c3bad79c38cb1704"
+      "sha256": "dfa01f48e13380c6b24b30a24e206c56eaac85d4a30cf2b0985927dd1feeef06"
     },
     {
       "name": "part-00006",
-      "size_bytes": 27971584,
-      "sha256": "3cbcb4a28d41ad71648de75bfb01e2580bda996ac1837ae2fb3fb3a93828d7d8"
+      "size_bytes": 30781440,
+      "sha256": "e90afa40304ae830cb4e831cd4305c980e25a3bf34df2b7152d793a965f39326"
     }
   ]
 }
