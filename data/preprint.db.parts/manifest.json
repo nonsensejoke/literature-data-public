@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "preprint.db",
-  "size_bytes": 332955648,
-  "sha256": "2fc3a4d462d9d30c9466beec32dddc278eae088bafc8cdb22a5d771a0f6a04f3",
+  "size_bytes": 333459456,
+  "sha256": "60f67116a02d46352d7fe2ed0641cb779657c62c59f9e18fe96da32428ef45a9",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "15fcb0aaa16c622cddd948329d85874cacd057a76b6123c70190c6d0e66d3a44"
+      "sha256": "b9fdaabe1689bfb4bfcaa7cead65a3b3aae301ef22cb9248bf745c2d6c243869"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "85fd45516a5cb2b1b364f17ba8674c5c8066ab6efd087513717d43c9a9205808"
+      "sha256": "5391023355da4ec4fc7d55aa6f0f359504b1a64c98076c982bf696f56a0d0fd9"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "74dd00cda20bbbd12f8df1b7d5c81316df01a2c64590a8408288f535cbfaf8cd"
+      "sha256": "a0f611c428cf2ebd5458924479608f0141ba924d62844d6fdbcca1ce859d1199"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "930463df8268107055bf61416820d5ed8a7d026483777adb7b2a38679a24bc38"
+      "sha256": "dd18e8ec83b172c3f9283638dddee8aa5a1c38ba706a8a0c92e1b85aba87f5d1"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "7dc41547ced5780b32129e1ae41c380cd6c6e6c5db176b994d52d914ac65e29f"
+      "sha256": "a3632ca3a7df6cde03aa95357ae26926ccefcd0b9e0a2bd6b4f8324f22a23218"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "f831e8e128c2e31efa7c50b6a777e3179075d8bc3640b1699d2633a959e6fc36"
+      "sha256": "42303b88c8901f3a26693281f4684505f3c34249b597eb800c11f8393003855d"
     },
     {
       "name": "part-00006",
-      "size_bytes": 30965760,
-      "sha256": "8502c9d625be7fac64b8f9cf6fab739df5b02457772e1ef437f1d0e50ad98d45"
+      "size_bytes": 31469568,
+      "sha256": "66294359b3aff29bbb45cb4c29f16bbde50760f4144053c8379a515862ddfcae"
     }
   ]
 }
