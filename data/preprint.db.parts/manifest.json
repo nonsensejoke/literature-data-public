@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "preprint.db",
-  "size_bytes": 333946880,
-  "sha256": "d4b72c5889731bf574b4a10d44bca97d1245ec7d6fe03c986e36a1d18c452195",
+  "size_bytes": 336650240,
+  "sha256": "6fad268aaaed5971f0abb36952a33ae17622072e713b3bb2303ee260c702ceea",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "42be85d3c33e0f6c4c2e62f4699f6baa7d4034a4ccfc6b90193e6ebe9eed60c4"
+      "sha256": "e3b1304844244ddae24b8032d334223a962f3557c593807fdb2ca0a011a43688"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "1cd983f64f77b6dd648909fe65cc8f234aacaf649e6143591afd0e13a166391c"
+      "sha256": "22cf74eb53284b27e700e50a16881e0cbce62e9051604d942e4bc5f6818a34f7"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "5825bab2176744ee5a0b4e4e1c77d4ac9525bf3ff093a05a8167dd7495104ef1"
+      "sha256": "078bb0569dc769893c5a776d7fcab60652a4e27095dbbaed5dc4ebe1bd1d8218"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "781d83f31ea5e0d8af6859debd1f8ac9edf1cacf810194e948318c413e8ff1da"
+      "sha256": "3c58a55d693e46f390b8d19790c8c205a513fc70dfd148fdd44deb9566851402"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "7b2740fda650c3ffda03db99eea378a3013e5d19c4e6e87d5f481a1da75872e9"
+      "sha256": "2acb163cb928b9511d1eab47470ded79ebd5b0423cad17e77fc700e3ecc0797e"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "39cdb462031f5fbc4d4141d9aa62eff2e6b87571a985c740c7085c0356ce7ec7"
+      "sha256": "262e099d2d4c2cab01e6ba590167d18fb79a88a9b23de4791a9b12107e8de559"
     },
     {
       "name": "part-00006",
-      "size_bytes": 31956992,
-      "sha256": "8d5387bfdaff25b95121a9195e4b06b37deca7e985d61cafedf2b74bfdb2192c"
+      "size_bytes": 34660352,
+      "sha256": "529450362736b339d60ef19ea8def755e94043bcaaece5d198d90bb52ec0cfd0"
     }
   ]
 }
