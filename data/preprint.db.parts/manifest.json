@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "preprint.db",
-  "size_bytes": 337285120,
-  "sha256": "80482ecb91e074ba2926d442d39df64de526ee00e08a9d931515ce3bc42519f0",
+  "size_bytes": 339951616,
+  "sha256": "36f71c91a161f1599c4723105dba1bdc1c2a16ac1beec434d13c8de5e6709edd",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "caeaf898f931dd0d6670f452ce8c30f7815acdb808deae909206864474788eab"
+      "sha256": "b67890b3a0ee0c28e1aaa011e4563f58603dbade830c893f224a6e967a5084eb"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "992e609941286dcbea91e69cb516c622c0b54fae6ce65904c59a8c8c28e189bd"
+      "sha256": "dbd89a1a423a55a9ce28a8c65484a1b53e8c67438104bd792b88c1c17f647c97"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "8a9b4422a045616f04a328760ed237b76fbb9e49118e2935fa5a74e7a0c4f2cf"
+      "sha256": "8a6fbb30f53d38fd675bf0771291f9ded0b35af18a485692a713bb762419c34f"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "2dacf683caa5809689d51b6cde5ba7d7f480559aa3d9bf85fff9677b1d865d5a"
+      "sha256": "6526ebfb1dacde5a91c9d98464aa85a3949da4e130fc0d321fbe0f9132b7f2dd"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "00d86348b317577011ae5d057d597ded87bc43c664044c9f928b2c17e1a21110"
+      "sha256": "1bb5ed2182f422a8e13796d686fe7375153bda2192003176cc0a2ca3ad9f85e7"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "396778d85c4950a7dabfa3ca0bffeb30d8482995d529cbee28f39e2405a8dbde"
+      "sha256": "3eb45a6cea4525891258c2a8a128cdc9a28954a6e91a7c8e8217e993aeb87ab8"
     },
     {
       "name": "part-00006",
-      "size_bytes": 35295232,
-      "sha256": "9b6949cb234161c89a22ddcaba589fd1fc9c78c13ef6748f97ac34f34154f1e9"
+      "size_bytes": 37961728,
+      "sha256": "053b971b5ec76fc63067abfb3a5958425be4db9abb30c9ad9a16f928cd3b56ee"
     }
   ]
 }
