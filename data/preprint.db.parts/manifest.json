@@ -2,7 +2,7 @@
   "format_version": 1,
   "database": "preprint.db",
   "size_bytes": 340049920,
-  "sha256": "9611344a46d8196bd48f5dd9af01a7206e8256859fa6451d12a66f5d8e463437",
+  "sha256": "6b43c532846278f1715f150e74c2efeef371573c342388424a2fc9e745579116",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
@@ -28,17 +28,17 @@
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "5ca4f216b55394161b46beec0bd210941ce3fea4c476c95c535c1d635deeed7e"
+      "sha256": "52773640c70cc8c56e54c81729040585ad3b12b216c5925df6cedf7287fec747"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "472fbbb7532cd492f73f855c1c25755890ecb7c1bf8d1b7288130cec7f087ebd"
+      "sha256": "c62068759e208221d7ff2a03190938e5d3aea99be13fcd4c9c71fd56831dfbc5"
     },
     {
       "name": "part-00006",
       "size_bytes": 38060032,
-      "sha256": "ec88d38491d2164356ca693081379526ae1eda192b1c98192fbd18231ad45f21"
+      "sha256": "981ab5ac0246536ae5cfcd9b321f9a4e69d78df619c1ef2cf386247175c5e649"
     }
   ]
 }
