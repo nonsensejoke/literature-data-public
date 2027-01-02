@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "preprint.db",
-  "size_bytes": 340045824,
-  "sha256": "427633e5b77348b6010e911f65098bee9c96374465c54f92ad9919d55c792897",
+  "size_bytes": 340049920,
+  "sha256": "9611344a46d8196bd48f5dd9af01a7206e8256859fa6451d12a66f5d8e463437",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "fe85e316731b2aaf7630311df7c813c02b9f865af3fe982c857c816fb47f3080"
+      "sha256": "fddc47da721b9c302b2a749ad121c385587a988b1ae2686f4cae7d8dd0ad798b"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "649ccc33728bb054d8a2ea5f22c5f9edbc3c99a6ecbc65385342e9c585e85c5d"
+      "sha256": "4a51ef4f6e72ace15f41a41612374d142c3ef5d0aa485b2caca006dc0b8b5c46"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "e824f279ebe843b609d09ff6347119d989d4ca887556d7dceb697b7d2a3d4b91"
+      "sha256": "32f7ec2aaae1d7ff2c6c52b2e9bd48aa9a05ce8bb0950190f01ada4575a5e680"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "846fc4219010de1ca311336d8774ad9169232f698ac671fd6a796a0b9035c0df"
+      "sha256": "02df7534d55e5115eeb2ca7f1c8cba004fe707c3b590ab114a66ed6adb68ce54"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "022b592cd172aff6693ae067afd79219b79a12a89ae3cf85c3bb23b44ecb7951"
+      "sha256": "5ca4f216b55394161b46beec0bd210941ce3fea4c476c95c535c1d635deeed7e"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "572f643f353446aca979938c6fa3b5569db4fca345749bee9819eb148994bd0a"
+      "sha256": "472fbbb7532cd492f73f855c1c25755890ecb7c1bf8d1b7288130cec7f087ebd"
     },
     {
       "name": "part-00006",
-      "size_bytes": 38055936,
-      "sha256": "c9181f742ccf555eb8ef95e4fa7c0ce994f61616d4a11a5c53b19a773755cccc"
+      "size_bytes": 38060032,
+      "sha256": "ec88d38491d2164356ca693081379526ae1eda192b1c98192fbd18231ad45f21"
     }
   ]
 }
