@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "preprint.db",
-  "size_bytes": 339976192,
-  "sha256": "e65c5c6e73640ee0528c8950a2aeb94cbbbe9a10d740e7adce1f37676c5a2214",
+  "size_bytes": 340045824,
+  "sha256": "07910f644dd3a9a44aa74d1a89b0825d5744fc614f6f6bbb7debf7e8b92aeb3a",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "8836d4a0799a5c5e32128beebaa2f2dae2d8e7453ef2b68891b0b97260c0a2ef"
+      "sha256": "a51977b2a3512023a498d9fd4380e71a838a8987d8be9050f7223019a831b24c"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "0a8e3784292aefabad153954d249379dfb32b707959ee7544679a916f14548e2"
+      "sha256": "649ccc33728bb054d8a2ea5f22c5f9edbc3c99a6ecbc65385342e9c585e85c5d"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "c1e1ef92785799af88239e97535ad2303b6649a50ca72c439a4dc6d9135566f1"
+      "sha256": "e824f279ebe843b609d09ff6347119d989d4ca887556d7dceb697b7d2a3d4b91"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "209ccadc3e1cdfce52c1e5ab785a89187e64de1a017ab138afa2246940ec2bfc"
+      "sha256": "846fc4219010de1ca311336d8774ad9169232f698ac671fd6a796a0b9035c0df"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "047c64c41773a8f7e40256a1dfe0980e20c85f950b1424b00abefea5379166c6"
+      "sha256": "022b592cd172aff6693ae067afd79219b79a12a89ae3cf85c3bb23b44ecb7951"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "34107acf7455f105ea25f3410a85313a2fa006dc17c9785fe2c2cc248e598cd0"
+      "sha256": "ac16774f2bf1316f04f5dfc5880e180f25c57bfdbd853c846d07ef36a4ba420e"
     },
     {
       "name": "part-00006",
-      "size_bytes": 37986304,
-      "sha256": "d3385b94df33db99e819221170872acd85843ccfbfee506b75dd6e12cfc8e083"
+      "size_bytes": 38055936,
+      "sha256": "03d7afaf1536a2b0bd28febd159c29ae150636f5200ce2e6170a1d6f6b7b481c"
     }
   ]
 }
